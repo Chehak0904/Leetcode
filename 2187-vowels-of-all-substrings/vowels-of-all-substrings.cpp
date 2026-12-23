@@ -1,0 +1,15 @@
+class Solution {
+public:
+    long long countVowels(string word) {
+        long long ans=0;
+        int n=word.size();
+        for(int i=0;i<n;i++){
+            char c=word[i];
+            if(c=='a' || c=='e' || c=='u' || c=='i' || c=='o'){
+                ans+=(long long)(i+1)*(n-i);
+            }
+            
+        }
+        return ans;
+    }
+};
